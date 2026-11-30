@@ -1,0 +1,44 @@
+{
+  "no": 24,
+  "konu": "Kiracıların hakları ve tahliye",
+  "yayin": "2026-12-01T20:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6306&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Bina riskli çıktı, kiracının hakları neler?",
+    "subtitle": "Bahçelievler'de kiracıların en sık sorduğu 5 bilgi"
+  },
+  "items": [
+    {
+      "h": "Tebligat binaya asılır",
+      "p": "Tahliye tutanağı yapıya asılır ve muhtarlıkta 15 gün ilan edilir; kiracı gibi şahsi hak sahipleri de bu yolla bilgilendirilir (md. 5)."
+    },
+    {
+      "h": "İlanın son günü önemli",
+      "p": "Muhtarlıktaki ilanın son günü tebligat yapılmış sayılır. Tahliyesi istenen yapılar Başkanlığın internet sayfasında da 15 gün ilan edilir."
+    },
+    {
+      "h": "Malike 90 güne kadar süre",
+      "p": "Riskli yapının yıktırılması için maliklere 90 günden fazla olmamak üzere süre verilir; taşınma takvimi de bu süreye göre şekillenir (md. 5)."
+    },
+    {
+      "h": "Kira yardımı yapılabilir",
+      "p": "Anlaşmayla tahliye edilen yapıların kiracılarına da geçici konut veya kira yardımı yapılabilir; kanun \"yapılabilir\" der, otomatik bir hak değildir (md. 5)."
+    },
+    {
+      "h": "Bir yıllık ikamet şartı",
+      "p": "En az bir yıldır ikamet ettiği tespit edilen kiracılara konut, özel hesaptan kredi veya konut sertifikası verilebilir (md. 6)."
+    }
+  ],
+  "last": {
+    "title": "Kiracı da sürecin tarafıdır.",
+    "accent": "sürecin tarafıdır",
+    "bullets": [
+      "Tebligat usulü 7471 sayılı Kanunla 2023'te yeniden düzenlendi.",
+      "Muhtarlık ve Başkanlık ilanlarını düzenli takip edin.",
+      "Yardım şartlarını başvurudan önce idareye sorun."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanun md. 5 ve 6"
+  }
+}
