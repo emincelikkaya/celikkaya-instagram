@@ -162,7 +162,7 @@ export const HapBilgiReel = (P) => {
     const shake = lt > 0.45 && lt < 0.9 ? Math.sin(lt * 80) * 8 : 0;
     content = (
       <>
-        <div style={{ ...R, display: 'inline-block', background: GOLD, color: INK, fontWeight: 700, fontSize: 96, padding: '6px 28px', letterSpacing: 6, transform: `scale(${pop}) translateX(${shake}px)`, transformOrigin: 'left center' }}>DİKKAT!</div>
+        <div style={{ ...R, display: 'inline-block', background: GOLD, color: INK, fontWeight: 700, fontSize: 96, padding: '6px 28px', letterSpacing: 6, transform: `scale(${pop}) translateX(${shake}px)`, transformOrigin: 'left center' }}>{P.hookTag || 'DİKKAT!'}</div>
         <div style={{ ...R, marginTop: 60, fontWeight: 700, fontSize: 118, lineHeight: 0.98, letterSpacing: -2, color: CREAM }}><Words text={P.cover.title} t={lt - 0.6} per={0.12} /></div>
         <div style={{ ...R, marginTop: 40, fontWeight: 600, fontSize: 60, color: GOLD, opacity: ease((lt - 1.8) / 0.4) }}>{P.cover.subtitle}</div>
       </>
@@ -195,7 +195,7 @@ export const HapBilgiReel = (P) => {
             </div>
           ))}
         </div>
-        <div style={{ ...R, marginTop: tight ? 40 : 64, display: 'inline-block', background: GOLD, color: INK, padding: '22px 36px', fontWeight: 700, fontSize: 52, transform: `scale(${pulse * ease((lt - 1.8) / 0.3)})`, transformOrigin: 'left center' }}>KAYDET + TAKİP ET</div>
+        <div style={{ ...R, marginTop: tight ? 40 : 64, display: 'inline-block', background: GOLD, color: INK, padding: '22px 36px', fontWeight: 700, fontSize: 52, transform: `scale(${pulse * ease((lt - 1.8) / 0.3)})`, transformOrigin: 'left center' }}>{P.cta || 'KAYDET + TAKİP ET'}</div>
         <div style={{ marginTop: 30, fontSize: 28, color: '#A8A49C', opacity: ease((lt - 2.2) / 0.4) }}>{P.last.note || ''}</div>
       </>
     );
@@ -220,7 +220,7 @@ export const HapBilgiReel = (P) => {
           return <div key={i} style={{ flex: 1, background: dark ? 'rgba(255,255,255,.25)' : 'rgba(21,22,22,.15)', borderRadius: 5, overflow: 'hidden' }}><div style={{ height: '100%', width: `${f * 100}%`, background: GOLD }} /></div>;
         })}
       </div>
-      <div style={{ ...R, position: 'absolute', left: 60, top: 150, fontWeight: 700, fontSize: 38, letterSpacing: 8, color: dark ? GOLD : '#8A6A3E' }}>HAP BİLGİ #{P.no}</div>
+      <div style={{ ...R, position: 'absolute', left: 60, top: 150, fontWeight: 700, fontSize: 38, letterSpacing: 8, color: dark ? GOLD : '#8A6A3E' }}>{P.label || `HAP BİLGİ #${P.no}`}</div>
       <Img src={staticFile(dark ? 'logo-acik.png' : 'logo.png')} style={{ position: 'absolute', right: 60, top: 138, height: 58, opacity: s.type === 'outro' ? 0 : 0.92 }} />
       <div style={{ position: 'absolute', left: 80, right: 80, top: 300 }}>{content}</div>
       <Character t={t} s={s} lt={lt} />

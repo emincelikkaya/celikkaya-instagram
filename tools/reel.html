@@ -108,7 +108,7 @@ window.render = (t) => {
     $('pg' + i).firstChild.style.width = (f * 100) + '%';
   });
   $('progress').style.opacity = s.type === 'hook' ? 0 : 1;
-  $('tag').innerHTML = `HAP BİLGİ #${P.no}`;
+  $('tag').innerHTML = P.label || `HAP BİLGİ #${P.no}`;
   $('tag').style.color = dark ? '#CBAA7F' : '#8A6A3E';
   // sağ üstte sade logo: zemine göre açık/koyu sürüm; kapanışta alt bant logoyu taşıdığı için gizlenir
   const wmSrc = dark ? 'logo-acik.png' : 'logo.png';
