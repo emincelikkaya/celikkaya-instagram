@@ -28,7 +28,7 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 22 | Yapı kullanma izni (iskân) nedir? | #22 · 2026-11-29 |
 | 23 | Dükkân sahiplerinin hakları | #23 · 2026-11-30 |
 | 24 | Kiracıların hakları ve tahliye | #24 · 2026-12-01 |
-| 25 | Mirasçı ve hisseli tapularda dönüşüm | |
+| 25 | Mirasçı ve hisseli tapularda dönüşüm | #25 · 2026-12-02 |
 | 26 | Vekaletle işlem yapmak | |
 | 27 | Yol terki nedir, dairemi küçültür mü? | |
 | 28 | Gecikme cezası ve teslim süresi | |
