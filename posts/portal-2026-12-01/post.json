@@ -4,22 +4,44 @@
   "hookTag": "YENİ!",
   "cta": "PORTALA GİRİN",
   "konu": "Çelikkaya Malik Portalı tanıtımı (reels)",
-  "kaynaklar": ["https://www.celikkayamulk.com/malik-portali/"],
+  "kaynaklar": [
+    "https://www.celikkayamulk.com/malik-portali/"
+  ],
   "cover": {
     "title": "İnşaat ne aşamada? Telefonunuza bakın.",
     "subtitle": "Dönüşümü cebinizden takip edin"
   },
   "items": [
-    {"h": "Aramanıza gerek yok", "p": "Kat maliklerinin en sık sorusu: inşaat ne aşamada? Cevabı artık portalda."},
-    {"h": "5 aşama, 21 adım", "p": "Sözleşmeden iskâna kadar sürecin her adımını ve sıradaki işi görürsünüz."},
-    {"h": "Şantiyeden fotoğraflar", "p": "Fotoğraflı gelişme bildirimleri ve genel ilerleme yüzdesi düzenli eklenir."},
-    {"h": "Belgeleriniz tek yerde", "p": "İmzalı sözleşme, ödeme planı ve geçmişi, çizimler ve teslim belgeleri."},
-    {"h": "Yalnızca sizin daireniz", "p": "Her malik kendi hesabıyla girer ve yalnızca kendi bilgilerini görür."}
+    {
+      "h": "Aramanıza gerek yok",
+      "p": "Kat maliklerinin en sık sorusu: inşaat ne aşamada? Cevabı artık portalda."
+    },
+    {
+      "h": "5 aşama, 21 adım",
+      "p": "Sözleşmeden iskâna kadar sürecin her adımını ve sıradaki işi görürsünüz."
+    },
+    {
+      "h": "Şantiyeden fotoğraflar",
+      "p": "Fotoğraflı gelişme bildirimleri ve genel ilerleme yüzdesi düzenli eklenir."
+    },
+    {
+      "h": "Belgeleriniz tek yerde",
+      "p": "İmzalı sözleşme, ödeme planı ve geçmişi, çizimler ve teslim belgeleri."
+    },
+    {
+      "h": "Yalnızca sizin daireniz",
+      "p": "Her malik kendi hesabıyla girer ve yalnızca kendi bilgilerini görür."
+    }
   ],
   "last": {
     "title": "Şeffaf dönüşüm, cebinizde.",
     "accent": "cebinizde",
-    "bullets": ["portal.celikkayamulk.com", "Projelerimizdeki her malike açık."],
+    "bullets": [
+      "portal.celikkayamulk.com",
+      "Projelerimizdeki her malike açık."
+    ],
     "note": "Çelikkaya Mülk Yapı · Bahçelievler"
-  }
+  },
+  "yayin": "2026-12-01T21:30:00+03:00",
+  "metricool_reel_id": 449830946
 }
