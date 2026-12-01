@@ -1,5 +1,7 @@
 # Konu bankası
 
+**Konu ilkesi:** Konular, malikin müteahhitten gerçekten öğrenmek istediği bilgiler olmalı: inşaat süreci, süre, sözleşme, m² ve daire paylaşımı, malzeme, teslim ve garanti. Kiracı hakları, dükkân/miras/vekâlet gibi hukuki hak anlatıları paylaşılmaz.
+
 Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuyu "#<no> · <tarih>" olarak işaretler. Kullanıcı satır ekleyebilir, sırayı değiştirebilir veya bir konuyu silebilir.
 
 | Sıra | Konu | Durum |
@@ -29,8 +31,19 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 23 | Dükkân sahiplerinin hakları | #23 · 2026-11-30 |
 | 24 | Kiracıların hakları ve tahliye | #24 · 2026-12-01 |
 | 25 | Mirasçı ve hisseli tapularda dönüşüm | #25 · 2026-12-02 |
-| 26 | Vekaletle işlem yapmak | |
 | 27 | Yol terki nedir, dairemi küçültür mü? | |
 | 28 | Gecikme cezası ve teslim süresi | |
 | 29 | Teminat mektubu nedir? | |
 | 30 | Kentsel dönüşüm sürecinin 5 aşaması | |
+| 31 | Yıkımdan anahtar teslimine dönüşüm ne kadar sürer? | |
+| 32 | Kat karşılığında size kaç m² düşer, nasıl hesaplanır? | |
+| 33 | Teknik şartname nedir, neden sözleşmeye eklenmeli? | |
+| 34 | Yeni dairenizde hangi malzemeler kullanılır? | |
+| 35 | Daire seçimi ve kura nasıl yapılır? | |
+| 36 | İnşaat sürerken şantiyeyi nasıl takip edersiniz? | |
+| 37 | Dönüşümde hangi masrafları kim öder? | |
+| 38 | Ek m² veya daha büyük daire almak mümkün mü? | |
+| 39 | Yeni binada otopark, asansör ve sığınak nasıl olur? | |
+| 40 | Anahtar tesliminde kontrol edilecek 5 şey | |
+| 41 | Müteahhidin bitmiş işlerini nasıl incelersiniz? | |
+| 42 | Teslimden sonra çıkan kusurlar: garanti nasıl işler? | |
