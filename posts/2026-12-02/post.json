@@ -1,47 +1,26 @@
 {
-  "no": 25,
-  "konu": "Mirasçı ve hisseli tapularda dönüşüm",
-  "yayin": "2026-12-02T20:30:00+03:00",
-  "kaynaklar": [
-    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6306&MevzuatTur=1&MevzuatTertip=5"
-  ],
+  "no": 26,
+  "konu": "Kentsel dönüşüm sürecinin 5 aşaması",
+  "yayin": "2026-12-02T12:30:00+03:00",
+  "kaynaklar": [],
   "cover": {
-    "title": "Miras kalan hisseli dairede dönüşüm nasıl işler?",
-    "subtitle": "Bahçelievler'de mirasçıların en sık sorduğu 5 bilgi"
+    "title": "Kentsel dönüşüm hangi aşamalardan geçer?",
+    "subtitle": "Sözleşmeden anahtara 5 adım"
   },
   "items": [
-    {
-      "h": "Oylar hisse oranında sayılır",
-      "p": "Karar kişi sayısıyla değil, tapudaki hisseleri oranında paydaşların salt çoğunluğuyla alınır (md. 6)."
-    },
-    {
-      "h": "Ölen malik süreci durdurmaz",
-      "p": "İdare; mirasçılık belgesi çıkartmaya, kayyım tayin ettirmeye veya tapuda kayıtlı son malike göre işlem yapmaya yetkilidir (md. 6)."
-    },
-    {
-      "h": "Vekâletle karar belgelenebilir",
-      "p": "İdareye anlaşan maliklerin imzaladığı karar tutanağı veya vekâletname ve sözleşme örnekleri sunulabilir; uzaktaki mirasçılar için kolaylık sağlar (md. 6)."
-    },
-    {
-      "h": "Katılmayan hisse satılabilir",
-      "p": "Çoğunluk kararına katılmayanın arsa payı, rayiç değerden az olmamak üzere anlaşan paydaşlara açık artırmayla satılır (md. 6)."
-    },
-    {
-      "h": "Veraset vergisinde muafiyet",
-      "p": "Kanun kapsamında sayılan dönüşüm işlemleri; noter ve tapu harcının yanında veraset ve intikal vergisinden de muaf tutulmuştur (md. 7)."
-    }
+    {"h": "Anlaşma ve sözleşme", "p": "Malikler müteahhitle anlaşır; daire paylaşımı, teslim süresi ve teknik şartname sözleşmeye yazılır."},
+    {"h": "Tahliye ve yıkım", "p": "Bina boşaltılır, abonelikler kapatılır; yıkım ruhsatıyla bina yıkılır ve enkaz kaldırılır."},
+    {"h": "Projeler ve yapı ruhsatı", "p": "Mimari, statik, elektrik ve mekanik projeler onaylanır; belediyeden yapı ruhsatı alınır."},
+    {"h": "Temelden çatıya inşaat", "p": "Zemin etüdü ve kazının ardından temel, kaba inşaat, çatı, dış cephe ve ince işler yapılır."},
+    {"h": "İskân ve anahtar teslimi", "p": "Yapı kullanma izni alınır; daireler kontrol edilip sözleşmedeki plana göre maliklere teslim edilir."}
   ],
   "last": {
-    "title": "Hisseniz kadar söz hakkınız var.",
-    "accent": "söz hakkınız var",
+    "title": "Her aşama, cebinizde.",
+    "accent": "cebinizde",
     "bullets": [
-      "Karar, hisseler oranında salt çoğunlukla alınır.",
-      "Malik vefat ettiyse idare mirasçılık belgesi çıkartabilir.",
-      "Katılmayanın payı rayiç değerin altında satılamaz."
+      "Süre ve şartname sözleşmede yazılı olsun.",
+      "Projelerimizde her aşamayı Malik Portalı'ndan izlersiniz."
     ],
-    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanun md. 6 ve 7"
-  },
-  "metricool_id": 448932196,
-  "metricool_reel_id": 448932176,
-  "metricool_story_id": 448932209
+    "note": "Bilgilendirme amaçlıdır. Çelikkaya Mülk Yapı · Bahçelievler"
+  }
 }

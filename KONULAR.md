@@ -30,11 +30,11 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 22 | Yapı kullanma izni (iskân) nedir? | #22 · 2026-11-29 |
 | 23 | Dükkân sahiplerinin hakları | #23 · 2026-11-30 |
 | 24 | Kiracıların hakları ve tahliye | #24 · 2026-12-01 |
-| 25 | Mirasçı ve hisseli tapularda dönüşüm | #25 · 2026-12-02 |
+| 25 | Mirasçı ve hisseli tapularda dönüşüm | iptal: konu ilkesi (#25 hazırlanmıştı, yayınlanmadı) |
 | 27 | Yol terki nedir, dairemi küçültür mü? | |
 | 28 | Gecikme cezası ve teslim süresi | |
 | 29 | Teminat mektubu nedir? | |
-| 30 | Kentsel dönüşüm sürecinin 5 aşaması | |
+| 30 | Kentsel dönüşüm sürecinin 5 aşaması | #26 · 2026-12-02 |
 | 31 | Yıkımdan anahtar teslimine dönüşüm ne kadar sürer? | |
 | 32 | Kat karşılığında size kaç m² düşer, nasıl hesaplanır? | |
 | 33 | Teknik şartname nedir, neden sözleşmeye eklenmeli? | |
