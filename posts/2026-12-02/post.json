@@ -1,0 +1,44 @@
+{
+  "no": 25,
+  "konu": "Mirasçı ve hisseli tapularda dönüşüm",
+  "yayin": "2026-12-02T20:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6306&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Miras kalan hisseli dairede dönüşüm nasıl işler?",
+    "subtitle": "Bahçelievler'de mirasçıların en sık sorduğu 5 bilgi"
+  },
+  "items": [
+    {
+      "h": "Oylar hisse oranında sayılır",
+      "p": "Karar kişi sayısıyla değil, tapudaki hisseleri oranında paydaşların salt çoğunluğuyla alınır (md. 6)."
+    },
+    {
+      "h": "Ölen malik süreci durdurmaz",
+      "p": "İdare; mirasçılık belgesi çıkartmaya, kayyım tayin ettirmeye veya tapuda kayıtlı son malike göre işlem yapmaya yetkilidir (md. 6)."
+    },
+    {
+      "h": "Vekâletle karar belgelenebilir",
+      "p": "İdareye anlaşan maliklerin imzaladığı karar tutanağı veya vekâletname ve sözleşme örnekleri sunulabilir; uzaktaki mirasçılar için kolaylık sağlar (md. 6)."
+    },
+    {
+      "h": "Katılmayan hisse satılabilir",
+      "p": "Çoğunluk kararına katılmayanın arsa payı, rayiç değerden az olmamak üzere anlaşan paydaşlara açık artırmayla satılır (md. 6)."
+    },
+    {
+      "h": "Veraset vergisinde muafiyet",
+      "p": "Kanun kapsamında sayılan dönüşüm işlemleri; noter ve tapu harcının yanında veraset ve intikal vergisinden de muaf tutulmuştur (md. 7)."
+    }
+  ],
+  "last": {
+    "title": "Hisseniz kadar söz hakkınız var.",
+    "accent": "söz hakkınız var",
+    "bullets": [
+      "Karar, hisseler oranında salt çoğunlukla alınır.",
+      "Malik vefat ettiyse idare mirasçılık belgesi çıkartabilir.",
+      "Katılmayanın payı rayiç değerin altında satılamaz."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanun md. 6 ve 7"
+  }
+}
