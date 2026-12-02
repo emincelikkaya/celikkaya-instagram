@@ -1,0 +1,43 @@
+{
+  "no": 27,
+  "konu": "Yol terki nedir, dairemi küçültür mü?",
+  "yayin": "2026-12-03T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3194&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Yol terki dairenizi küçültür mü?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Yol terki nedir?",
+      "p": "İmar planı yolu genişletiyorsa parselinizin yola düşen kısmı kamuya ayrılır; bu alana yeni bina yapılamaz."
+    },
+    {
+      "h": "Arsa küçülünce ne olur?",
+      "p": "İnşaat alanı genellikle parsel alanı üzerinden hesaplanır; parsel küçülürse toplam inşaat alanı da azalabilir."
+    },
+    {
+      "h": "Her binada aynı değil",
+      "p": "Etkiyi imar planı, plan notları ve parselin konumu belirler; komşu binanın durumu sizinkiyle aynı olmayabilir."
+    },
+    {
+      "h": "Önce imar durumunu öğrenin",
+      "p": "Belediyeden alınan imar durumu belgesi yol genişliğini, çekme mesafelerini ve terk edilecek alanı gösterir."
+    },
+    {
+      "h": "Hesap sözleşmeye yazılsın",
+      "p": "Size düşecek net m², terk sonrası parsel alanı üzerinden hesaplanıp sözleşmeye ve daire krokisine yazılmalı."
+    }
+  ],
+  "last": {
+    "title": "Sözleşmeden önce imar durumuna bakın.",
+    "accent": "imar durumuna",
+    "bullets": [
+      "Parselasyon (imar uygulaması) yapılan yerlerde düzenleme ortaklık payı, yol, park, otopark gibi kamu alanları için ayrılır.",
+      "Bu pay, düzenlemeden önceki yüzölçümünün yüzde 45'ini geçemez."
+    ],
+    "note": "Bilgilendirme amaçlıdır; kişisel durumunuz için uzmana danışın. Kaynak: 3194 sayılı İmar Kanunu, md. 18"
+  }
+}
