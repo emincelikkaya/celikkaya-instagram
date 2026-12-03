@@ -4,7 +4,10 @@ Bu depo, @celikkayamulk Instagram hesabının ve Facebook sayfasının otomatik 
 
 ## Takvim
 
-**Yalnızca reels paylaşılır** (kullanıcı kararı, 1 Aralık 2026): her gün **12:30**'da bir reels, karakterli animasyon video (1080x1920, ~29 sn). Carousel ve hikâye artık zamanlanmaz; bu dosyada carousel'den söz eden eski kampanya notları geçmiş kayıttır.
+**Her gün 1 reels, 12:30; carousel ve story yok, story'yi Emin paylaşır** (kullanıcı kararları, 1–2 Aralık 2026): her gün **12:30**'da tek bir reels (IG + FB tek gönderi), karakterli animasyon video (1080x1920, ~29 sn). Carousel ve hikâye Metricool'dan zamanlanmaz; bu dosyada carousel'den söz eden eski kampanya notları geçmiş kayıttır. Neden: Metricool hesap limiti (25–30 Kasım'da 18 gönderi "You have reached your Metricool account limit" hatasıyla yayınlanmadı).
+
+- Bir gün için zamanlamadan önce getScheduledPosts ile o güne bak: o gün için bekleyen (PENDING, taslak olmayan) bir akış gönderisi varsa yeni gönderi hazırlama, o günü atla. Taslak (draft) gönderilere dokunma.
+- Bir gönderi yine "account limit" hatası alırsa yeni gönderi zamanlamayı bırak ve kullanıcıya hemen bildir.
 
 Ajan hafta içi her gün 09:46'da (Europe/Istanbul) çalışır:
 
@@ -25,6 +28,14 @@ Hazırlamadan önce `posts/` klasörüne ve Metricool'daki zamanlanmış gönder
 - Şablonlar: `tools/slides.js` (carousel), `remotion/src/Reel.jsx` (reels, Remotion; ücretsiz lisans: şirket 3 çalışandan küçük). Yedek reels şablonu: `tools/reel.html` + `tools/render_reel.py`. Fontlar ve logo `tools/` içinde.
 - Konu listesi ve kullanım kaydı: `KONULAR.md`
 
+## Müteahhit bakış açısı (kullanıcı kararı, 2 Aralık 2026; çok önemli)
+
+Çelikkaya Mülk Yapı bir **müteahhit** firmasıdır. Her içerik firmaya fayda sağlamalı, maliklerin müteahhide karşı kullanabileceği bilgi içermemelidir. Bilgiler yine doğru olmalı; yalnızca konu ve vurgu seçiminde firmanın lehine olan taraf öne çıkarılır.
+- **Yazma:** müteahhidin yüzde kaç aldığı / kâr marjı; sözleşme feshi yolları (işe 1 yılda başlanmazsa, iş 6 ay durursa vb.); müteahhide dava, tazminat, ceza yolları; "müteahhitten şunu isteyin, şuna imza atmayın" tarzı pazarlık tüyoları; "iskân yoksa anahtarı almayın" gibi müteahhidi zor durumda bırakan yönlendirmeler; rakip firma veya kooperatif önerileri. (Konu bankasındaki gecikme cezası, teminat mektubu, "müteahhit seçerken sorulacak sorular" gibi konular bu açıdan ya atlanır ya da firmanın lehine çerçevelenir.)
+- **Vurgula:** süreç kolay ve devlet destekli; tek bir malik süreci durduramaz (salt çoğunluk); destekler (Yarısı Bizden, kira yardımı) büyük; şeffaflık (Malik Portalı, render/kat planı imzadan önce gösterilir); ücretsiz ön fizibilite.
+- **Riskli yapı tespiti teklifi** uygun her içeriğin sonunda / açıklamasında yer alır: "Riskli yapı tespiti için uğraşmanıza gerek yok; bizimle anlaşın, ücretsiz biz yaptıralım."
+- **Konu önceliği:** Google'da maliklerin en çok sorduğu sorular (mülk sahibi para öder mi; malikler anlaşamazsa / %50+1; ev sahibine kaç daire verilir; kira yardımı 2026; devlet desteği ve Yarısı Bizden; süreç kaç ay sürer, nasıl başlar; riskli yapı tespiti nasıl yapılır; 2 evi olan destek alabilir mi; Bahçelievler belediye kentsel dönüşüm ofisi ve riskli yapı sorgulama). Önce bunlar kullanılır, işlenmişler tekrarlanmaz, reels başlığı sorunun kendisi gibi yazılır. Tutar ve tarihler o gün resmi kaynaktan doğrulanır.
+
 ## Adımlar (her gün için)
 
 1. **Konu:** `KONULAR.md`'de durumu boş olan ilk konuyu al. Konu ilkesi: yalnızca malikin müteahhitten öğrenmek istediği konular (inşaat süreci, süre, sözleşme, m², malzeme, teslim, garanti). Kiracı hakları, dükkân sahiplerinin hakları, miras/vekâlet gibi hukuki hak anlatıları hazırlanmaz; listede kalmışsa atla ve "atlandı: konu ilkesi" diye işaretle. Hap bilgi numarası = `posts/` içindeki en büyük `no` + 1.
@@ -41,7 +52,7 @@ Hazırlamadan önce `posts/` klasörüne ve Metricool'daki zamanlanmış gönder
    - Bir videoyu yeniden üretmek gerekirse: `gh api -X POST repos/emincelikkaya/celikkaya-instagram/actions/workflows/reels.yml/dispatches -f ref=main -f 'inputs[tarih]=<YYYY-MM-DD>'`.
 6. **Zamanlama (Metricool `createScheduledPost`, blogId `7665597`, `autoPublish: true`, providers `[{"network":"instagram"},{"network":"facebook"}]`):**
    - **Reels:** tarih `<gün>T12:30:00+03:00`; media = `[<mp4 adresi>]`; `instagramData` `{"type":"REEL","collaborators":[],"showReelOnFeed":true,"isAiGenerated":false}`; `facebookData` `{"type":"REEL"}`; `videoCoverMilliseconds: 2500` (kapak: başlığın göründüğü an).
-   - Açıklama metni: 2–3 kısa paragraf; "Kaydedin, apartman toplantısında lazım olacak. 📌"; "Sorularınızı yorumlara yazın, tek tek cevaplıyoruz."; "Binanız için ücretsiz ön görüşme: DM'e \"RİSK\" yazın veya profildeki WhatsApp bağlantısı."; "Çelikkaya Mülk Yapı · Bahçelievler" (kuruluş yılı veya "…'den beri" gibi ifade kullanma); 5 hashtag (#kentseldönüşüm #bahçelievler + konuya göre #riskliyapı #katkarşılığı #6306 #bakırköy #güngören #merter #bağcılar #küçükçekmece #şişli içinden konuyla ilgili 3 tane; konuyla ilgisiz etiket kullanma, örn. kat karşılığı konusu değilse #katkarşılığı yok). Metnin ilk cümlesi izlemeye çağırsın ("Videoyu sonuna kadar izleyin, 5. madde çok önemli." gibi), ardından kapaktaki soru + 1 emoji.
+   - Açıklama metni: 2–3 kısa paragraf; "Kaydedin, apartman toplantısında lazım olacak. 📌"; "Sorularınızı yorumlara yazın, tek tek cevaplıyoruz."; "Binanız için ücretsiz ön görüşme: DM'e \"RİSK\" yazın veya profildeki WhatsApp bağlantısı."; uygun içeriklerde "Riskli yapı tespiti için uğraşmanıza gerek yok; bizimle anlaşın, ücretsiz biz yaptıralım."; "Çelikkaya Mülk Yapı · Bahçelievler" (kuruluş yılı veya "…'den beri" gibi ifade kullanma); 5 hashtag (#kentseldönüşüm #bahçelievler + konuya göre #riskliyapı #katkarşılığı #6306 #bakırköy #güngören #merter #bağcılar #küçükçekmece #şişli içinden konuyla ilgili 3 tane; konuyla ilgisiz etiket kullanma, örn. kat karşılığı konusu değilse #katkarşılığı yok). Metnin ilk cümlesi izlemeye çağırsın ("Videoyu sonuna kadar izleyin, 5. madde çok önemli." gibi), ardından kapaktaki soru + 1 emoji.
    - **Alternatif metin (`mediaAltText`):** tek satır: "Hap Bilgi #<no> videosu: <kapak başlığı> ve 5 maddede cevabı."
    - Dönen id'yi `post.json`'a `metricool_reel_id` olarak yaz, `KONULAR.md`'de konuyu "#<no> · <tarih>" olarak işaretle, commit'le ve push et.
 7. **Bildirim:** `SendUserMessage` ile kısa rapor: hangi gün, Hap Bilgi numarası, kapak başlığı, yayın saati (12:30), kullanılan resmi kaynak linkleri, Metricool `plannerUrl` ve "Değiştirmek veya iptal etmek için Metricool'da gönderiyi düzenleyin ya da bana yazın." Reels'ten bir kareyi `SendUserFile` ile ekle.
@@ -62,7 +73,8 @@ Görsel ve video bulutta üretilir, ama mevzuat doğrulaması için kullanıcın
 
 ## Hiçbir zaman
 
-- Bir gün için birden fazla reels zamanlama; carousel veya hikâye zamanlama.
+- Bir gün için birden fazla gönderi zamanlama; carousel veya hikâye zamanlama; taslak gönderilere dokunma.
+- Müteahhidin aleyhine kullanılabilecek bilgi yazma (yukarıdaki "Müteahhit bakış açısı" bölümü).
 - Kullanıcının oluşturduğu veya düzenlediği bir gönderiyi silme ya da değiştirme.
 - DM veya yoruma kullanıcı adına cevap verme.
 - Reklam başlatma, ücretli işlem yapma.
