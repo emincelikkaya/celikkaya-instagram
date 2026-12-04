@@ -1,0 +1,44 @@
+{
+  "no": 28,
+  "konu": "Kentsel dönüşümde ev sahibi para öder mi?",
+  "yayin": "2026-12-05T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6306&MevzuatTur=1&MevzuatTertip=5",
+    "https://csb.gov.tr/haberler/istanbul-icin-yarisi-bizden-kampanyasi-302278"
+  ],
+  "cover": {
+    "title": "Kentsel dönüşümde ev sahibi para öder mi?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Kat karşılığında inşaatı müteahhit üstlenir",
+      "p": "Kat karşılığı modelde malik arsa payını verir, inşaat maliyetini yüklenici karşılar; malik karşılığında yeni dairesini alır."
+    },
+    {
+      "h": "Harç ve vergiler alınmaz",
+      "p": "6306 kapsamındaki işlemler noter ve tapu harcından, belediye harçlarından ve damga vergisinden muaftır (md. 7)."
+    },
+    {
+      "h": "Devlet hibesi geri ödenmez",
+      "p": "İstanbul'da Yarısı Bizden ile konut başına 875 bin TL hibe veriliyor; ödeme hak sahibi adına yükleniciye yapılıyor."
+    },
+    {
+      "h": "Taşınma masrafına da destek var",
+      "p": "Kampanyada konut başına tek seferde 125 bin TL taşınma desteği ödeniyor; dairede kiracı oturuyorsa kiracıya veriliyor."
+    },
+    {
+      "h": "Daha büyük daire isteğe bağlı",
+      "p": "Hakkınızdan fazla m² isterseniz fark ödenir; istemezseniz bu karar tamamen size kalır."
+    }
+  ],
+  "last": {
+    "title": "Riskli yapı tespitini ücretsiz biz yaptıralım.",
+    "accent": "ücretsiz",
+    "bullets": [
+      "6306 kapsamındaki işlemlerde noter, tapu ve belediye harçları ile damga vergisi alınmaz.",
+      "Yarısı Bizden: konut başına 875 bin TL hibe, 875 bin TL kredi, 125 bin TL taşınma desteği."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanun md. 7; Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (Yarısı Bizden)"
+  }
+}

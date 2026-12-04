@@ -1,0 +1,43 @@
+{
+  "no": 30,
+  "konu": "2 evi olan kentsel dönüşüm desteğinden yararlanabilir mi?",
+  "yayin": "2026-12-07T12:30:00+03:00",
+  "kaynaklar": [
+    "https://csb.gov.tr/haberler/istanbul-icin-yarisi-bizden-kampanyasi-302278"
+  ],
+  "cover": {
+    "title": "2 evi olan devlet desteği alabilir mi?",
+    "subtitle": "Yarısı Bizden'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Evet, ikinci eve de destek var",
+      "p": "Yarısı Bizden'de birden fazla konutu olan hak sahibi, her konutu için kampanyadan yararlanabiliyor."
+    },
+    {
+      "h": "İlk konut: 1 milyon 875 bin TL",
+      "p": "İlk konut için 875 bin TL hibe, 875 bin TL kredi ve 125 bin TL taşınma desteği veriliyor."
+    },
+    {
+      "h": "Diğer her konut: 1,75 milyon kredi",
+      "p": "İlk konuttan sonraki her bir konut için 1 milyon 750 bin TL kredi imkânı sunuluyor."
+    },
+    {
+      "h": "Dükkânınız varsa o da kapsamda",
+      "p": "Bir iş yeri için 437 bin 500 TL hibe, 437 bin 500 TL kredi ve 125 bin TL taşınma desteği var."
+    },
+    {
+      "h": "Diğer her dükkâna 875 bin kredi",
+      "p": "Hak sahibinin diğer her bir dükkânı için 875 bin TL kredi desteği sağlanıyor; gelir şartı aranmıyor."
+    }
+  ],
+  "last": {
+    "title": "Her bağımsız bölüm için destek var.",
+    "accent": "Her bağımsız bölüm",
+    "bullets": [
+      "Kredi geri ödemesi yapı ruhsatından 2 yıl sonra başlar, vade 10 yıla kadar.",
+      "Bina bazlı dönüşümde ödemeler hak sahibi adına yükleniciye yapılır."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, \"16 soruda İstanbul için Yarısı Bizden\""
+  }
+}

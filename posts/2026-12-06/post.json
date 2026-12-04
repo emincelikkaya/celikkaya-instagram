@@ -1,0 +1,43 @@
+{
+  "no": 29,
+  "konu": "Yarısı Bizden nasıl işliyor?",
+  "yayin": "2026-12-06T12:30:00+03:00",
+  "kaynaklar": [
+    "https://csb.gov.tr/haberler/istanbul-icin-yarisi-bizden-kampanyasi-302278"
+  ],
+  "cover": {
+    "title": "Yarısı Bizden kampanyası nasıl işliyor?",
+    "subtitle": "İstanbul'da devlet desteği"
+  },
+  "items": [
+    {
+      "h": "Konut başına 1 milyon 875 bin TL",
+      "p": "Bina bazlı dönüşümde her konut için 875 bin TL hibe, 875 bin TL kredi ve 125 bin TL taşınma desteği veriliyor."
+    },
+    {
+      "h": "e-Devlet başvurusu gerekmez",
+      "p": "Kat irtifakı kurulduktan sonra hak sahibi tespiti için ilçe belediyesine başvurulur, randevuda sözleşme imzalanır."
+    },
+    {
+      "h": "Ödeme yükleniciye aşama aşama",
+      "p": "İş başlayınca %30, taşıyıcı sistem bitince %30, sıva aşamasında %30, iskânda %10 ödeme yapılır."
+    },
+    {
+      "h": "Kredi ödemesi 2 yıl sonra",
+      "p": "Geri ödeme yapı ruhsatından 2 yıl sonra başlar; 10 yıla kadar vade, ödemenin ilk yılı faizsiz."
+    },
+    {
+      "h": "Gelir şartı aranmaz",
+      "p": "Kredi verilirken gelir ve kredi puanına bakılmaz; İstanbul'un 39 ilçesindeki riskli yapı sahipleri yararlanabilir."
+    }
+  ],
+  "last": {
+    "title": "Kampanya 2027 sonuna uzatıldı.",
+    "accent": "2027 sonuna",
+    "bullets": [
+      "Bakanlığa göre kampanya 31 Aralık 2027'ye kadar sürecek.",
+      "Yeni yapı, otopark ve sığınak hariç eski yapının 1,5 katını geçmemeli."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, \"16 soruda İstanbul için Yarısı Bizden\""
+  }
+}
