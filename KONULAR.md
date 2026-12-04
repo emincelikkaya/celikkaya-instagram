@@ -47,3 +47,6 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 40 | Anahtar tesliminde kontrol edilecek 5 şey | |
 | 41 | Müteahhidin bitmiş işlerini nasıl incelersiniz? | |
 | 42 | Teslimden sonra çıkan kusurlar: garanti nasıl işler? | |
+| 43 | soru (Google): Kentsel dönüşümde ev sahibi para öder mi? | #28 · 2026-12-05 |
+| 44 | soru (Google): Yarısı Bizden nasıl işliyor? | #29 · 2026-12-06 |
+| 45 | soru (Google): 2 evi olan dönüşüm desteğinden yararlanabilir mi? | #30 · 2026-12-07 |
