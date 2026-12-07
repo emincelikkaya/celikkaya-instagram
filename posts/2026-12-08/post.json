@@ -1,0 +1,44 @@
+{
+  "no": 31,
+  "konu": "Kentsel dönüşümde ev sahibine kaç daire verilir?",
+  "yayin": "2026-12-08T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5",
+    "https://csb.gov.tr/haberler/istanbul-icin-yarisi-bizden-kampanyasi-302278"
+  ],
+  "cover": {
+    "title": "Kentsel dönüşümde ev sahibine kaç daire verilir?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Sayıyı kanun değil anlaşma belirler",
+      "p": "Kat karşılığı dahil hangi usulle yeniden yapılacağına ve paylaşıma malikler ile yüklenicinin anlaşması karar verir."
+    },
+    {
+      "h": "Esas ölçü: arsa payınız",
+      "p": "Kararlar malikin hissesi, yani arsa payı oranında alınır. Bugünkü payınız yeni binadaki yerinizin temelidir."
+    },
+    {
+      "h": "Kat planını imzadan önce görün",
+      "p": "Biz hangi dairenin kime düştüğünü, render ve kat planıyla imzadan önce gösteriyoruz; her şey Malik Portalı'nda şeffaf."
+    },
+    {
+      "h": "Devlet hibesi maliyetten düşer",
+      "p": "Yarısı Bizden'de konut başına 875 bin TL hibe bina maliyetinden düşülür; ödeme hak sahibi adına yükleniciye yapılır."
+    },
+    {
+      "h": "Tek kişi süreci durduramaz",
+      "p": "Karar, hisseleri oranında salt çoğunlukla alınır. Katılmayan malike teklifi incelemesi için 15 gün tanınır."
+    }
+  ],
+  "last": {
+    "title": "Daire hesabınızı ücretsiz çıkaralım.",
+    "accent": "ücretsiz",
+    "bullets": [
+      "Yeniden yapım ve paylaşım kararı, hisseleri oranında paydaşların salt çoğunluğuyla alınır.",
+      "Riskli yapı tespiti için uğraşmayın; bizimle anlaşın, ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanunun Uygulama Yönetmeliği; Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (Yarısı Bizden)"
+  }
+}

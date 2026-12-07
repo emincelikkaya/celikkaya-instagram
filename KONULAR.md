@@ -50,3 +50,4 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 43 | soru (Google): Kentsel dönüşümde ev sahibi para öder mi? | #28 · 2026-12-05 |
 | 44 | soru (Google): Yarısı Bizden nasıl işliyor? | #29 · 2026-12-06 |
 | 45 | soru (Google): 2 evi olan dönüşüm desteğinden yararlanabilir mi? | #30 · 2026-12-07 |
+| 46 | soru (Google): Kentsel dönüşümde ev sahibine kaç daire verilir? | #31 · 2026-12-08 |
