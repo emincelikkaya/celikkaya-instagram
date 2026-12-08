@@ -1,0 +1,43 @@
+{
+  "no": 32,
+  "konu": "Malikler anlaşamazsa kentsel dönüşüm ne olur?",
+  "yayin": "2026-12-09T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6306&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Malikler anlaşamazsa kentsel dönüşüm ne olur?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Herkesin imzası gerekmez",
+      "p": "Karar, hisseleri oranında paydaşların salt çoğunluğuyla (%50+1) alınır. Tek bir malikin itirazı süreci durdurmaz."
+    },
+    {
+      "h": "Teklif katılmayana bildirilir",
+      "p": "Karar ve anlaşma şartları, katılmayan maliklere noter aracılığıyla ya da muhtarlıkta 15 gün ilanla bildirilir."
+    },
+    {
+      "h": "15 gün inceleme süresi var",
+      "p": "Bildirimden itibaren 15 gün içinde teklif incelenmez veya kabul edilmezse arsa payı Kanun kapsamında satılır."
+    },
+    {
+      "h": "Pay rayiç değerin altına satılmaz",
+      "p": "Katılmayanın arsa payı, rayiç değerden az olmamak üzere anlaşan paydaşlara açık artırmayla satılır."
+    },
+    {
+      "h": "Ruhsat işleri de çoğunlukla yürür",
+      "p": "Yıkım, yapım izni ve ruhsat gibi işlemler de salt çoğunluk kararına dayanarak yapılır; herkes beklenmez."
+    }
+  ],
+  "last": {
+    "title": "Çoğunluğu birlikte sağlayalım.",
+    "accent": "birlikte",
+    "bullets": [
+      "Kararlar hisseleri oranında paydaşların salt çoğunluğuyla alınır; tek kişi süreci durduramaz.",
+      "Riskli yapı tespiti için uğraşmayın; bizimle anlaşın, ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun (mevzuat.gov.tr)"
+  }
+}
