@@ -52,3 +52,4 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 45 | soru (Google): 2 evi olan dönüşüm desteğinden yararlanabilir mi? | #30 · 2026-12-07 |
 | 46 | soru (Google): Kentsel dönüşümde ev sahibine kaç daire verilir? | #31 · 2026-12-08 |
 | 47 | soru (Google): Malikler anlaşamazsa ne olur? (%50+1) | #32 · 2026-12-09 |
+| 48 | soru (Google): Kentsel dönüşüm nasıl başlar, ne yapmak lazım? | #33 · 2026-12-10 |
