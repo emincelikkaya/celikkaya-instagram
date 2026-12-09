@@ -1,0 +1,44 @@
+{
+  "no": 33,
+  "konu": "Kentsel dönüşüm nasıl başlar, ne yapmak lazım?",
+  "yayin": "2026-12-10T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6306&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Kentsel dönüşüm nasıl başlar, ne yapmak lazım?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "İlk adım: riskli yapı tespiti",
+      "p": "Malik veya kanuni temsilcisi, Bakanlıkça lisanslı bir kuruluşa başvurur. Talep elektronik sistem üzerinden yapılır."
+    },
+    {
+      "h": "Masrafını biz üstleniyoruz",
+      "p": "Tespit masrafı normalde malike aittir. Bizimle anlaşırsanız riskli yapı tespitini ücretsiz biz yaptırıyoruz."
+    },
+    {
+      "h": "Sonuç tapuya işlenir",
+      "p": "Riskli yapı tapunun beyanlar hanesine yazılır, e-Devlet'ten bildirilir ve muhtarlıkta 15 gün ilan edilir."
+    },
+    {
+      "h": "Karar için çoğunluk yeterli",
+      "p": "Malikler hisseleri oranında salt çoğunlukla (%50+1) karar alır. Herkesin imzasını beklemek gerekmez."
+    },
+    {
+      "h": "Yıkım ruhsatı hızla çıkar",
+      "p": "Bina boşaltılıp abonelikler kapatılınca yıkım ruhsatı, malik muvafakati aranmadan 6 iş günü içinde düzenlenir."
+    }
+  ],
+  "last": {
+    "title": "İlk adımı birlikte atalım.",
+    "accent": "birlikte",
+    "bullets": [
+      "Riskli alan dışındaki riskli yapılarda kira yardımı süresi 18 aydır.",
+      "Riskli yapı tespiti için uğraşmayın; bizimle anlaşın, ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanun ve Uygulama Yönetmeliği (mevzuat.gov.tr)"
+  }
+}
