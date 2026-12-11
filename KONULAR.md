@@ -35,7 +35,7 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 28 | Gecikme cezası ve teslim süresi | |
 | 29 | Teminat mektubu nedir? | |
 | 30 | Kentsel dönüşüm sürecinin 5 aşaması | #26 · 2026-12-02 |
-| 31 | Yıkımdan anahtar teslimine dönüşüm ne kadar sürer? | |
+| 31 | Yıkımdan anahtar teslimine dönüşüm ne kadar sürer? | #35 · 2026-12-13 (Google sorusu olarak işlendi) |
 | 32 | Kat karşılığında size kaç m² düşer, nasıl hesaplanır? | |
 | 33 | Teknik şartname nedir, neden sözleşmeye eklenmeli? | |
 | 34 | Yeni dairenizde hangi malzemeler kullanılır? | |
@@ -53,3 +53,6 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 46 | soru (Google): Kentsel dönüşümde ev sahibine kaç daire verilir? | #31 · 2026-12-08 |
 | 47 | soru (Google): Malikler anlaşamazsa ne olur? (%50+1) | #32 · 2026-12-09 |
 | 48 | soru (Google): Kentsel dönüşüm nasıl başlar, ne yapmak lazım? | #33 · 2026-12-10 |
+| 49 | soru (Google): Kira yardımı 2026 ne kadar, kaç ay yatıyor? | #34 · 2026-12-12 |
+| 50 | soru (Google): Kentsel dönüşüm kaç ay sürer? | #35 · 2026-12-13 |
+| 51 | soru (Google): Bahçelievler'de binam riskli mi, nasıl sorgulanır? | #36 · 2026-12-14 |
