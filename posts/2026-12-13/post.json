@@ -1,0 +1,44 @@
+{
+  "no": 35,
+  "konu": "Kentsel dönüşüm kaç ay sürer?",
+  "yayin": "2026-12-13T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6306&MevzuatTur=1&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Kentsel dönüşüm kaç ay sürer?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Tespit 15 gün ilan edilir",
+      "p": "Riskli yapı maliklere e-Devlet'ten bildirilir ve muhtarlıkta 15 gün ilan edilir; ilanın son günü tebliğ sayılır."
+    },
+    {
+      "h": "Herkesin imzasını beklemezsiniz",
+      "p": "Malikler hisseleri oranında salt çoğunlukla (%50+1) karar alır. Tek bir malik süreci durduramaz."
+    },
+    {
+      "h": "Yıkım için en fazla 90 gün",
+      "p": "Kanuna göre riskli yapının yıktırılması için maliklere doksan günden fazla olmamak üzere süre verilir."
+    },
+    {
+      "h": "Bu dönemde 18 ay kira yardımı",
+      "p": "Riskli alan dışındaki riskli yapılarda tahliye veya yıkım tarihinden itibaren 18 ay kira yardımı yapılabilir."
+    },
+    {
+      "h": "İnşaat süresi projeye göre değişir",
+      "p": "Kat sayısı ve proje büyüklüğü süreyi belirler. Süreci Malik Portalı'ndan adım adım takip edersiniz."
+    }
+  ],
+  "last": {
+    "title": "İlk adımı bugün atalım.",
+    "accent": "bugün",
+    "bullets": [
+      "Ücretsiz ön fizibilite ile binanızın takvimini birlikte çıkaralım.",
+      "Riskli yapı tespiti için uğraşmayın; bizimle anlaşın, ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanun md. 5-6 ve Uygulama Yönetmeliği (mevzuat.gov.tr)"
+  }
+}

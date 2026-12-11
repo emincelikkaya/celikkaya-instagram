@@ -1,0 +1,46 @@
+{
+  "no": 36,
+  "konu": "Binam riskli mi, e-Devlet'ten nasıl öğrenirim?",
+  "yayin": "2026-12-14T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.turkiye.gov.tr/csb-riskli-yapi-tespiti-4609",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6306&MevzuatTur=1&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5",
+    "https://www.bahcelievler.istanbul/mudurlukler"
+  ],
+  "cover": {
+    "title": "Binam riskli mi, e-Devlet'ten nasıl öğrenirim?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "e-Devlet'te Riskli Yapı Tespiti ekranı",
+      "p": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı başlığındaki \"Riskli Yapı Tespiti\" hizmetine e-Devlet şifrenizle girin."
+    },
+    {
+      "h": "Tespit size bildirilir",
+      "p": "Riskli yapı tespiti maliklere e-Devlet'ten bildirilir, binaya tutanak asılır ve muhtarlıkta 15 gün ilan edilir."
+    },
+    {
+      "h": "Tapuda beyan olarak görünür",
+      "p": "Riskli yapı, tapunun beyanlar hanesine işlenmek üzere en geç 10 iş günü içinde tapu müdürlüğüne bildirilir."
+    },
+    {
+      "h": "Tespit yoksa lisanslı kuruluş",
+      "p": "Binanız için henüz tespit yapılmadıysa malik veya kanuni temsilcisi Bakanlıkça lisanslı bir kuruluşa başvurur."
+    },
+    {
+      "h": "Uğraşmayın, ücretsiz biz yaptıralım",
+      "p": "Bizimle anlaşırsanız riskli yapı tespitini ücretsiz biz yaptırıyoruz ve süreci baştan sona biz yürütüyoruz."
+    }
+  ],
+  "last": {
+    "title": "Tespiti ücretsiz biz yaptıralım.",
+    "accent": "ücretsiz",
+    "bullets": [
+      "Bahçelievler Belediyesi Kentsel Dönüşüm Müdürlüğü'ne 444 0 311 çağrı merkezinden ulaşılır.",
+      "Riskli yapı tespiti için uğraşmayın; bizimle anlaşın, ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: e-Devlet (turkiye.gov.tr); 6306 sayılı Kanun md. 3 ve Uygulama Yönetmeliği"
+  }
+}
