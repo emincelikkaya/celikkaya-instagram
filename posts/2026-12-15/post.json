@@ -1,0 +1,43 @@
+{
+  "no": 37,
+  "konu": "Riskli yapı tespitini kim ister, yıkım süresi ne kadar?",
+  "yayin": "2026-12-15T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Riskli yapı tespitini kim ister, yıkım ne zaman?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Tespiti kimler isteyebilir?",
+      "p": "Öncelikle yapı malikleri veya kanuni temsilcileri ister. Talep, Bakanlığın elektronik sistemi üzerinden lisanslı bir kuruluşa yapılır."
+    },
+    {
+      "h": "Devlet de isteyebilir",
+      "p": "Başkanlık veya belediye tespiti kendisi yapabilir ya da maliklere süre vererek yaptırılmasını isteyebilir."
+    },
+    {
+      "h": "Kesinleşince yıkım bildirimi gelir",
+      "p": "Tespit kesinleşince tutanak binaya asılır, maliklere e-Devlet'ten bildirilir ve muhtarlıkta 15 gün ilan edilir."
+    },
+    {
+      "h": "Yıkım için en fazla 90 gün",
+      "p": "Belediye, binanın tahliyesi ve yıktırılması için maliklere 90 günü geçmeyecek bir süre verir."
+    },
+    {
+      "h": "Yıkım ruhsatı 6 iş gününde",
+      "p": "Maliklerden birinin başvurusu yeter; tahliye ve abonelik kapatma belgeleriyle ruhsat, diğer maliklerin muvafakati aranmadan 6 iş gününde düzenlenir."
+    }
+  ],
+  "last": {
+    "title": "Tespiti ücretsiz biz yaptıralım.",
+    "accent": "ücretsiz",
+    "bullets": [
+      "Tespit masrafı normalde maliklere aittir; bizimle anlaşırsanız ücretsiz biz yaptırıyoruz.",
+      "Yıkım ruhsatı için tüm maliklerin onayı aranmaz."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanun Uygulama Yönetmeliği md. 7 ve 8"
+  }
+}
