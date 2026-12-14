@@ -56,3 +56,4 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 49 | soru (Google): Kira yardımı 2026 ne kadar, kaç ay yatıyor? | #34 · 2026-12-12 |
 | 50 | soru (Google): Kentsel dönüşüm kaç ay sürer? | #35 · 2026-12-13 |
 | 51 | soru (Google): Bahçelievler'de binam riskli mi, nasıl sorgulanır? | #36 · 2026-12-14 |
+| 52 | soru (Google): Riskli yapı tespitini kim ister, yıkım süresi ne kadar? | #37 · 2026-12-15 |
