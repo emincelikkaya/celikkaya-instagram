@@ -32,15 +32,15 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 24 | Kiracıların hakları ve tahliye | #24 · 2026-12-01 |
 | 25 | Mirasçı ve hisseli tapularda dönüşüm | iptal: konu ilkesi (#25 hazırlanmıştı, yayınlanmadı) |
 | 27 | Yol terki nedir, dairemi küçültür mü? | #27 · 2026-12-03 |
-| 28 | Gecikme cezası ve teslim süresi | |
-| 29 | Teminat mektubu nedir? | |
+| 28 | Gecikme cezası ve teslim süresi | atlandı: müteahhit bakış açısı |
+| 29 | Teminat mektubu nedir? | atlandı: müteahhit bakış açısı |
 | 30 | Kentsel dönüşüm sürecinin 5 aşaması | #26 · 2026-12-02 |
 | 31 | Yıkımdan anahtar teslimine dönüşüm ne kadar sürer? | #35 · 2026-12-13 (Google sorusu olarak işlendi) |
-| 32 | Kat karşılığında size kaç m² düşer, nasıl hesaplanır? | |
-| 33 | Teknik şartname nedir, neden sözleşmeye eklenmeli? | |
+| 32 | Kat karşılığında size kaç m² düşer, nasıl hesaplanır? | atlandı: #31 ile örtüşüyor, paylaşım oranı konusu |
+| 33 | Teknik şartname nedir, neden sözleşmeye eklenmeli? | atlandı: müteahhit bakış açısı |
 | 34 | Yeni dairenizde hangi malzemeler kullanılır? | |
 | 35 | Daire seçimi ve kura nasıl yapılır? | |
-| 36 | İnşaat sürerken şantiyeyi nasıl takip edersiniz? | |
+| 36 | İnşaat sürerken şantiyeyi nasıl takip edersiniz? | #38 · 2026-12-16 |
 | 37 | Dönüşümde hangi masrafları kim öder? | |
 | 38 | Ek m² veya daha büyük daire almak mümkün mü? | |
 | 39 | Yeni binada otopark, asansör ve sığınak nasıl olur? | |
