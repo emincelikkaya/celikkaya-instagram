@@ -1,0 +1,44 @@
+{
+  "no": 38,
+  "konu": "İnşaat sürerken şantiyeyi nasıl takip edersiniz?",
+  "yayin": "2026-12-16T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4708&MevzuatTur=1&MevzuatTertip=5",
+    "https://www.celikkayamulk.com/malik-portali/"
+  ],
+  "cover": {
+    "title": "İnşaat sürerken şantiyeyi nasıl takip edersiniz?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Her aşama Malik Portalı'nda",
+      "p": "Sözleşmeden iskâna 5 aşama ve 21 adımı, sıradaki işi telefonunuzdan görürsünüz. Aramanıza gerek kalmaz."
+    },
+    {
+      "h": "Şantiyeden fotoğraflı bildirimler",
+      "p": "Fotoğraflı gelişme bildirimleri ve genel ilerleme yüzdesi portala düzenli eklenir."
+    },
+    {
+      "h": "Bağımsız yapı denetimi",
+      "p": "Apartmanlar, Bakanlık izinli bir yapı denetim kuruluşunca denetlenir. Yapının ruhsat ve projesine uygunluğu adım adım kontrol edilir."
+    },
+    {
+      "h": "Malzeme laboratuvarda test edilir",
+      "p": "Zemin, malzeme ve imalat deneyleri, şartname ve standartlara uygun olarak laboratuvarlarda yaptırılır."
+    },
+    {
+      "h": "Biten binaya kimlik sertifikası",
+      "p": "Denetlenerek tamamlanan binaya bina kimlik sertifikası asılır; binanın teknik bilgilerine yapı sahipleri de ulaşabilir."
+    }
+  ],
+  "last": {
+    "title": "Her adımı birlikte izleyelim.",
+    "accent": "birlikte",
+    "bullets": [
+      "Malik Portalı, projelerimizdeki her malike açık.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 4708 sayılı Yapı Denetimi Hakkında Kanun md. 1-2"
+  }
+}
