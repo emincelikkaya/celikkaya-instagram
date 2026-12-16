@@ -1,0 +1,44 @@
+{
+  "no": 39,
+  "konu": "Yeni binada asansör zorunlu mu, kaç tane olur?",
+  "yayin": "2026-12-17T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23722&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Yeni binada asansör zorunlu mu, kaç tane?",
+    "subtitle": "Dönüşümde en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "4 ve üzeri katta asansör şart",
+      "p": "Bağımsız bölümlü bodrum dahil 4 ve üzeri katlı binalarda asansör zorunlu; 3 katlıda asansör yeri bırakılır (md. 34/1)."
+    },
+    {
+      "h": "Kabin ölçüsü yönetmelikle belirli",
+      "p": "Tek asansörlü binada kabinin dar kenarı en az 1,20 m, alanı 1,80 m², kapı net geçişi 0,90 m olur (md. 34/2)."
+    },
+    {
+      "h": "Bodrum dahil tüm katlara iner",
+      "p": "Asansör; bağımsız bölüm, ortak alan veya eklenti bulunan bodrumlar dahil tüm katlara hizmet vermek zorundadır (md. 34/8)."
+    },
+    {
+      "h": "20'den fazla dairede en az 2 asansör",
+      "p": "10 kat ve üzeri ya da zemin kat üstünde 20'den fazla konut bulunan binalarda en az 2 asansör zorunludur (md. 34/4)."
+    },
+    {
+      "h": "Elektrik kesilse de güvenli iniş",
+      "p": "Bu binalarda asansörlerden biri arıza veya elektrik kesintisinde zemin kata inip kapısını açacak şekilde kesintisiz güçle beslenir (md. 34/4)."
+    }
+  ],
+  "last": {
+    "title": "Yeni bina, rahat ulaşım.",
+    "accent": "rahat ulaşım",
+    "bullets": [
+      "Asansörlere bina girişinden engelsiz erişim zorunludur.",
+      "Kat sayısı kuralı 1 Temmuz 2026'da güncellendi.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Planlı Alanlar İmar Yönetmeliği md. 34"
+  }
+}
