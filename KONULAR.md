@@ -43,7 +43,7 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 36 | İnşaat sürerken şantiyeyi nasıl takip edersiniz? | #38 · 2026-12-16 |
 | 37 | Dönüşümde hangi masrafları kim öder? | |
 | 38 | Ek m² veya daha büyük daire almak mümkün mü? | |
-| 39 | Yeni binada otopark, asansör ve sığınak nasıl olur? | #39 · 2026-12-17 (yalnızca asansör; otopark ve sığınak ayrı konu olarak işlenebilir) |
+| 39 | Yeni binada otopark, asansör ve sığınak nasıl olur? | #39 · 2026-12-17 (asansör); #40 · 2026-12-18 (sığınak); otopark ayrı konu olarak işlenebilir |
 | 40 | Anahtar tesliminde kontrol edilecek 5 şey | |
 | 41 | Müteahhidin bitmiş işlerini nasıl incelersiniz? | |
 | 42 | Teslimden sonra çıkan kusurlar: garanti nasıl işler? | |
