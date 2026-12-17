@@ -1,0 +1,45 @@
+{
+  "no": 40,
+  "konu": "Yeni binada sığınak zorunlu mu?",
+  "yayin": "2026-12-18T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4883&MevzuatTur=7&MevzuatTertip=5",
+    "https://www.resmigazete.gov.tr/eskiler/2025/11/20251107-2.htm"
+  ],
+  "cover": {
+    "title": "Yeni binada sığınak zorunlu mu?",
+    "subtitle": "Dönüşümde en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "10 ve üzeri dairede sığınak şart",
+      "p": "Sadece konut olan binada 10'dan az bağımsız bölüm varsa sığınak aranmaz; 10 ve üzerinde zorunludur (md. 7)."
+    },
+    {
+      "h": "Sığınak emsale dahil edilmez",
+      "p": "Sığınak alanı emsal hesabına girmez; yani binanın inşaat hakkından düşülmez (md. 6)."
+    },
+    {
+      "h": "Kişi başına en az 1 m²",
+      "p": "3 ve daha fazla odalı her daire için 4 kişi sayılır; kişi başına en az net 1 m² sığınak ayrılır (md. 8)."
+    },
+    {
+      "h": "Otopark sığınak olarak yapılabilir",
+      "p": "Konutta otopark sığınak niteliğinde inşa edilirse ayrıca sığınak yeri ayırma şartı aranmaz (md. 14)."
+    },
+    {
+      "h": "Barışta ortak alan olarak kullanılır",
+      "p": "Kat malikleri kurulunun beşte dört kararıyla, sığınak özelliği korunarak ortak alan amaçlı kullanılabilir (md. 14)."
+    }
+  ],
+  "last": {
+    "title": "Yeni bina, güvenli bodrum.",
+    "accent": "güvenli bodrum",
+    "bullets": [
+      "Sığınak kuralları 7 Kasım 2025'te güncellendi.",
+      "Sığınağın iç yüksekliği net 2,40 m'den az olamaz.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Sığınak Yönetmeliği md. 6, 7, 8, 14"
+  }
+}
