@@ -43,7 +43,7 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 36 | İnşaat sürerken şantiyeyi nasıl takip edersiniz? | #38 · 2026-12-16 |
 | 37 | Dönüşümde hangi masrafları kim öder? | |
 | 38 | Ek m² veya daha büyük daire almak mümkün mü? | |
-| 39 | Yeni binada otopark, asansör ve sığınak nasıl olur? | #39 · 2026-12-17 (asansör); #40 · 2026-12-18 (sığınak); otopark ayrı konu olarak işlenebilir |
+| 39 | Yeni binada otopark, asansör ve sığınak nasıl olur? | #39 · 2026-12-17 (asansör); #40 · 2026-12-18 (sığınak); #41 · 2026-12-19 (otopark) |
 | 40 | Anahtar tesliminde kontrol edilecek 5 şey | |
 | 41 | Müteahhidin bitmiş işlerini nasıl incelersiniz? | |
 | 42 | Teslimden sonra çıkan kusurlar: garanti nasıl işler? | |
@@ -57,3 +57,5 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 50 | soru (Google): Kentsel dönüşüm kaç ay sürer? | #35 · 2026-12-13 |
 | 51 | soru (Google): Bahçelievler'de binam riskli mi, nasıl sorgulanır? | #36 · 2026-12-14 |
 | 52 | soru (Google): Riskli yapı tespitini kim ister, yıkım süresi ne kadar? | #37 · 2026-12-15 |
+| 53 | Yandaki binayla birlikte kentsel dönüşüm olur mu? (parsel birleştirme) | #42 · 2026-12-20 |
+| 54 | Kentsel dönüşüm toplantısı nasıl yapılır, kim çağırır? | #43 · 2026-12-21 |
