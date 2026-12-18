@@ -1,0 +1,43 @@
+{
+  "no": 42,
+  "konu": "Yandaki binayla birlikte kentsel dönüşüm olur mu?",
+  "yayin": "2026-12-20T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Yandaki binayla birlikte kentsel dönüşüm olur mu?",
+    "subtitle": "Bahçelievler'de bitişik binalar için 5 bilgi"
+  },
+  "items": [
+    {
+      "h": "Evet, parseller birleştirilebilir",
+      "p": "Birleşmesi mümkün parsellerde (tevhit) tek proje yapılabilir. Şart: üzerlerindeki yapıların tamamı riskli yapı olarak tespit edilmiş olmalı."
+    },
+    {
+      "h": "Her parselde ayrı çoğunluk yeterli",
+      "p": "Birleşme kararı, her parselde ayrı ayrı, hisseleri oranında paydaşların salt çoğunluğuyla (%50+1) alınır. Tek bir malik süreci durduramaz."
+    },
+    {
+      "h": "Sonraki kararlar birlikte alınır",
+      "p": "Parseller birleşince yeni bina kararı, oluşan ortak parselde yine hisse oranında salt çoğunlukla verilir."
+    },
+    {
+      "h": "Yıkımı beklemek gerekmez",
+      "p": "Birleşme ve yeniden yapım kararı, binalar yıkılmadan önce de alınabilir. Böylece proje baştan birlikte planlanır."
+    },
+    {
+      "h": "Aradaki boş arsa da katılabilir",
+      "p": "Arada veya bitişikte boş parsel varsa projeye eklenebilir; bunun için boş parselin bütün maliklerinin oybirliği gerekir."
+    }
+  ],
+  "last": {
+    "title": "Komşu binayla birlikte bakalım.",
+    "accent": "birlikte",
+    "bullets": [
+      "Birleşme imar planına uygun mu? Ücretsiz ön fizibilitede inceleyelim.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanunun Uygulama Yönetmeliği md. 15 (değişiklik: 4 Şubat 2026)"
+  }
+}

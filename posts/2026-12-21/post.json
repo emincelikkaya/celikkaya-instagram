@@ -1,0 +1,43 @@
+{
+  "no": 43,
+  "konu": "Kentsel dönüşüm toplantısı nasıl yapılır, kim çağırır?",
+  "yayin": "2026-12-21T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Kentsel dönüşüm toplantısı nasıl yapılır, kim çağırır?",
+    "subtitle": "Bahçelievler'de apartmanlar için 5 adım"
+  },
+  "items": [
+    {
+      "h": "Tek malikin istemesi yeterli",
+      "p": "Riskli yapılarda karar almak üzere, maliklerden birinin istemiyle bütün malikler toplantıya çağrılır."
+    },
+    {
+      "h": "Çağrı 15 gün ilan edilir",
+      "p": "Yer ve zaman, Ek-12 formuyla muhtarlıkta veya bina kapısında ya da panosunda 15 gün ilan edilir; noterle de bildirilebilir."
+    },
+    {
+      "h": "İlan herkese bildirim sayılır",
+      "p": "İlanla yapılan çağrıda, ilanın son günü toplantı yeri ve zamanı tüm paydaşlara tebliğ edilmiş sayılır."
+    },
+    {
+      "h": "Toplantı da karar da çoğunlukla",
+      "p": "Hisseleri oranında paydaşların en az salt çoğunluğu (%50+1) yeterlidir. Tek bir malik süreci durduramaz."
+    },
+    {
+      "h": "Karar imzalanıp tutanağa bağlanır",
+      "p": "Alınan karar taraflarca imzalanır ve tutanağa bağlanır. Katılmayanlara teklif ayrıca resmi yolla bildirilir."
+    }
+  ],
+  "last": {
+    "title": "Toplantıya hazır gidin.",
+    "accent": "hazır",
+    "bullets": [
+      "Toplantıdan önce binanız için ücretsiz ön fizibilite hazırlayalım.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 sayılı Kanunun Uygulama Yönetmeliği md. 15"
+  }
+}

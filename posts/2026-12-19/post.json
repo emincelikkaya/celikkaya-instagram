@@ -1,0 +1,44 @@
+{
+  "no": 41,
+  "konu": "Yeni binada her daireye otopark zorunlu mu?",
+  "yayin": "2026-12-19T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24408&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Yeni binada her daireye otopark zorunlu mu?",
+    "subtitle": "Dönüşümde en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Otopark, ruhsatın şartıdır",
+      "p": "Kural olarak otopark yeri ayrılmadan yapı ruhsatı, otopark hazır olmadan iskân verilmez (md. 10)."
+    },
+    {
+      "h": "120 m² altında 2 daireye 1",
+      "p": "Brüt 80–120 m² arası dairelerde her 2 daireye, 80 m² altında her 3 daireye en az 1 otopark ayrılır (Ek-1)."
+    },
+    {
+      "h": "120 m² üstünde her daireye 1",
+      "p": "Brüt 120–180 m² arası her daireye en az 1, 180 m² ve üzeri her daireye en az 2 otopark ayrılır (Ek-1)."
+    },
+    {
+      "h": "Küçük arsada dönüşüme kolaylık",
+      "p": "Riskli yapısı yıkılan 500 m² ve altı parselde otopark başka yolla karşılanamıyorsa, ruhsat başvurusunda bedelin %25'i ödenir (md. 10)."
+    },
+    {
+      "h": "20 ve üzeri otoparkta şarj yeri",
+      "p": "Zorunlu otoparkı 20 ve üzeri olan yeni binalarda yerlerin en az %5'i, şarj ünitesiyle elektrikli araca uygun yapılır (md. 5)."
+    }
+  ],
+  "last": {
+    "title": "Yeni bina, hazır park yeri.",
+    "accent": "hazır park yeri",
+    "bullets": [
+      "Küçük arsa sınırı 27 Aralık 2025'te 250 m²'den 500 m²'ye çıktı.",
+      "Belediyeler en az otopark sayılarını artırabilir.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Otopark Yönetmeliği md. 5, 8, 10 ve Ek-1"
+  }
+}
