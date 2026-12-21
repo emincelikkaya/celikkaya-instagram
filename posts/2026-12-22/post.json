@@ -1,0 +1,43 @@
+{
+  "no": 44,
+  "konu": "Yeni dairenizde hangi malzemeler kullanılır?",
+  "yayin": "2026-12-22T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13594&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Yeni dairenizde hangi malzemeler kullanılır?",
+    "subtitle": "Yalıtım ve enerji sınıfında 5 yasal kural"
+  },
+  "items": [
+    {
+      "h": "Malzemede CE veya G işareti şart",
+      "p": "Binada kullanılan yapı ve yalıtım malzemelerinin CE veya G uygunluk işareti ile uygunluk beyanı ya da belgesi olması zorunludur."
+    },
+    {
+      "h": "Isı yalıtımı TS 825'e göre",
+      "p": "Yıllık ısıtma enerjisi ihtiyacı TS 825 sınır değerinin altında kalır; duvar, döşeme ve çatı ısı köprüsü bırakmadan yalıtılır."
+    },
+    {
+      "h": "Komşu daireyle aranıza da yalıtım",
+      "p": "Daireler arasındaki duvar, taban ve tavanda R direnci en az 0,80 m²K/W olacak şekilde yalıtım uygulanır."
+    },
+    {
+      "h": "Büyük binalar neredeyse sıfır enerjili",
+      "p": "Toplam inşaat alanı 2000 m² ve üzeri binalarda enerji sınıfı B veya daha iyi olur, enerjinin en az %10'u yenilenebilirdir."
+    },
+    {
+      "h": "Enerji kimlik belgesi 10 yıl geçerli",
+      "p": "Belge binanın enerji sınıfını, yalıtım özelliklerini ve ısıtma-soğutma verimini gösterir; düzenlendiği tarihten itibaren 10 yıl geçerlidir."
+    }
+  ],
+  "last": {
+    "title": "Sağlam malzeme, sıcak yuva.",
+    "accent": "sıcak",
+    "bullets": [
+      "Render ve kat planını imzadan önce gösteriyoruz.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Binalarda Enerji Performansı Yönetmeliği md. 9, 23, 25"
+  }
+}
