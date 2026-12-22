@@ -1,0 +1,44 @@
+{
+  "no": 45,
+  "konu": "Daire seçimi ve kura nasıl yapılır?",
+  "yayin": "2026-12-23T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=634&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Daire seçimi ve kura nasıl yapılır?",
+    "subtitle": "Yeni binada hangi daire kimin? 5 kural"
+  },
+  "items": [
+    {
+      "h": "Daireler sözleşmede belirlenir",
+      "p": "Kat karşılığı sözleşmesinde her hak sahibine düşen bağımsız bölüm belirlenir; kat irtifakı bu dağılıma göre kurulur."
+    },
+    {
+      "h": "Yöntemi maliklerle birlikte seçiyoruz",
+      "p": "Kura, mevcut kata göre eşleştirme veya uzlaşma: dağıtım yöntemi maliklerle birlikte kararlaştırılır ve sözleşmeye yazılır."
+    },
+    {
+      "h": "Arsa payı dairenin değerine göre",
+      "p": "Her dairenin arsa payı, konumu ve büyüklüğüne göre hesaplanan değeriyle orantılı olarak projede tahsis edilir."
+    },
+    {
+      "h": "Komşunun ipoteği size geçmez",
+      "p": "Eski tapudaki ipotek ve haciz şerhleri yeni binada yalnızca borçlu malike düşen dairelerin üzerinde devam eder."
+    },
+    {
+      "h": "Kat irtifakında tek tek imza yok",
+      "p": "Talep edilirse kat irtifakını Başkanlık, TOKİ veya İdare kurar; onaylı mimari proje esas alınır, malik imzası aranmaz."
+    }
+  ],
+  "last": {
+    "title": "Her daire, sahibine net.",
+    "accent": "net",
+    "bullets": [
+      "Kat planını ve daire dağılımını imzadan önce gösteriyoruz.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 Uygulama Yönetmeliği md. 15; Kat Mülkiyeti Kanunu md. 3"
+  }
+}
