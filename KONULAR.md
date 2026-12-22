@@ -39,7 +39,7 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 32 | Kat karşılığında size kaç m² düşer, nasıl hesaplanır? | atlandı: #31 ile örtüşüyor, paylaşım oranı konusu |
 | 33 | Teknik şartname nedir, neden sözleşmeye eklenmeli? | atlandı: müteahhit bakış açısı |
 | 34 | Yeni dairenizde hangi malzemeler kullanılır? | #44 · 2026-12-22 (yalıtım ve enerji sınıfı) |
-| 35 | Daire seçimi ve kura nasıl yapılır? | |
+| 35 | Daire seçimi ve kura nasıl yapılır? | #45 · 2026-12-23 |
 | 36 | İnşaat sürerken şantiyeyi nasıl takip edersiniz? | #38 · 2026-12-16 |
 | 37 | Dönüşümde hangi masrafları kim öder? | |
 | 38 | Ek m² veya daha büyük daire almak mümkün mü? | |
