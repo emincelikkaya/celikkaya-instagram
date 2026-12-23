@@ -1,0 +1,43 @@
+{
+  "no": 46,
+  "konu": "Ek m² veya daha büyük daire almak mümkün mü?",
+  "yayin": "2026-12-24T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16849&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Daha büyük daire almak mümkün mü?",
+    "subtitle": "Bahçelievler'de en sık sorulan"
+  },
+  "items": [
+    {
+      "h": "Evet, m² farkını ödeyerek",
+      "p": "Hakkınıza düşenden daha büyük bir daire isterseniz aradaki m² farkını ödeyerek alabilirsiniz; şartlar sözleşmeye yazılır."
+    },
+    {
+      "h": "Toplam alanı imar planı belirler",
+      "p": "Binada ne kadar inşaat alanı yapılabileceğini imar planındaki yapılaşma hakkı belirler; ek m² bu sınır içinde planlanır."
+    },
+    {
+      "h": "İsteğinizi proje aşamasında söyleyin",
+      "p": "Daha büyük daire veya ek daire talebinizi proje çizilmeden iletin; kat planını buna göre birlikte hazırlıyoruz."
+    },
+    {
+      "h": "Fark ve ödeme sözleşmede net",
+      "p": "Ek m² tutarı ve ödeme takvimi kat karşılığı sözleşmesinde açıkça yazılır; sürpriz maliyet çıkmaz."
+    },
+    {
+      "h": "Planı imzadan önce görürsünüz",
+      "p": "Render ve kat planını imzadan önce gösteriyoruz; yeni dairenizi çizimde görerek karar verirsiniz."
+    }
+  ],
+  "last": {
+    "title": "İsteğinize göre daire, net planla.",
+    "accent": "net planla",
+    "bullets": [
+      "Kat karşılığı uygulamasına hisseleri oranında salt çoğunlukla karar verilir.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 6306 Uygulama Yönetmeliği md. 15"
+  }
+}

@@ -41,8 +41,8 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 34 | Yeni dairenizde hangi malzemeler kullanılır? | #44 · 2026-12-22 (yalıtım ve enerji sınıfı) |
 | 35 | Daire seçimi ve kura nasıl yapılır? | #45 · 2026-12-23 |
 | 36 | İnşaat sürerken şantiyeyi nasıl takip edersiniz? | #38 · 2026-12-16 |
-| 37 | Dönüşümde hangi masrafları kim öder? | |
-| 38 | Ek m² veya daha büyük daire almak mümkün mü? | |
+| 37 | Dönüşümde hangi masrafları kim öder? | atlandı: #28 ile örtüşüyor |
+| 38 | Ek m² veya daha büyük daire almak mümkün mü? | #46 · 2026-12-24 |
 | 39 | Yeni binada otopark, asansör ve sığınak nasıl olur? | #39 · 2026-12-17 (asansör); #40 · 2026-12-18 (sığınak); #41 · 2026-12-19 (otopark) |
 | 40 | Anahtar tesliminde kontrol edilecek 5 şey | |
 | 41 | Müteahhidin bitmiş işlerini nasıl incelersiniz? | |
