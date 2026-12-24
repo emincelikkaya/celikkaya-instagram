@@ -44,7 +44,7 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 37 | Dönüşümde hangi masrafları kim öder? | atlandı: #28 ile örtüşüyor |
 | 38 | Ek m² veya daha büyük daire almak mümkün mü? | #46 · 2026-12-24 |
 | 39 | Yeni binada otopark, asansör ve sığınak nasıl olur? | #39 · 2026-12-17 (asansör); #40 · 2026-12-18 (sığınak); #41 · 2026-12-19 (otopark) |
-| 40 | Anahtar tesliminde kontrol edilecek 5 şey | |
+| 40 | Anahtar tesliminde kontrol edilecek 5 şey | #47 · 2026-12-25 ("Anahtar teslimi nasıl yapılır?" olarak, müteahhit bakış açısıyla) |
 | 41 | Müteahhidin bitmiş işlerini nasıl incelersiniz? | |
 | 42 | Teslimden sonra çıkan kusurlar: garanti nasıl işler? | |
 | 43 | soru (Google): Kentsel dönüşümde ev sahibi para öder mi? | #28 · 2026-12-05 |
