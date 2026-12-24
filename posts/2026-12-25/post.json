@@ -1,0 +1,45 @@
+{
+  "no": 47,
+  "konu": "Anahtar teslimi nasıl yapılır? (KONULAR #40, müteahhit bakış açısıyla)",
+  "yayin": "2026-12-25T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3194&MevzuatTur=1&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=634&MevzuatTur=1&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6305&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Anahtar teslimi nasıl yapılır?",
+    "subtitle": "Yeni dairenize taşınmadan önce 5 adım"
+  },
+  "items": [
+    {
+      "h": "Önce yapı kullanma izni alınır",
+      "p": "İnşaat bitince belediyeden yapı kullanma izni (iskân) alınır; belediye başvuruyu en geç 30 gün içinde sonuçlandırmak zorundadır."
+    },
+    {
+      "h": "Elektrik ve su iskânla açılır",
+      "p": "Kullanma izni alınan bağımsız bölümler elektrik, su ve kanalizasyon hizmetlerinden yararlanır; abonelikler bu izinle açılır."
+    },
+    {
+      "h": "Tapu kendiliğinden kat mülkiyetine geçer",
+      "p": "İskân belgesi tapuya elektronik gönderilir; cins değişikliği ve kat mülkiyetine geçiş resen yapılır, döner sermaye ücreti alınmaz."
+    },
+    {
+      "h": "Deprem sigortanızı (DASK) hazırlayın",
+      "p": "Su ve elektrik aboneliği açılırken zorunlu deprem sigortasının varlığı kontrol edilir; poliçenizi taşınmadan önce yaptırın."
+    },
+    {
+      "h": "Daireyi birlikte gezip teslim ediyoruz",
+      "p": "Teslim günü yeni dairenizi sizinle birlikte geziyor, anahtarınızı elden teslim ediyoruz."
+    }
+  ],
+  "last": {
+    "title": "Anahtarınız hazır, evraklar tamam.",
+    "accent": "evraklar tamam",
+    "bullets": [
+      "İnşaatın bitme günü, kullanma izninin verildiği tarihtir.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 3194 s. İmar K. md. 30-31; 634 s. KMK md. 10; 6305 s. Kanun md. 11"
+  }
+}
