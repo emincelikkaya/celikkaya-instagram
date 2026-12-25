@@ -1,0 +1,43 @@
+{
+  "no": 48,
+  "konu": "Yeni dairede odalar en az kaç m² olur? (yeni konu, KONULAR #55)",
+  "yayin": "2026-12-26T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23722&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Yeni dairede odalar en az kaç m² olur?",
+    "subtitle": "Yönetmelikteki asgari ölçüler 5 maddede"
+  },
+  "items": [
+    {
+      "h": "En az 12 m² oturma odası",
+      "p": "Her konutta en az bir oturma odası bulunur; net alanı en az 12 m², dar kenarı en az 3 metredir."
+    },
+    {
+      "h": "En az 9 m² yatak odası",
+      "p": "Her konutta en az bir yatak odası bulunur; net alanı en az 9 m², dar kenarı en az 2,50 metredir."
+    },
+    {
+      "h": "Mutfak 3,30 m², banyo 3 m²",
+      "p": "Mutfak en az 3,30 m², banyo en az 3 m² net alanla yapılır; ikisinin de dar kenarı en az 1,50 metredir."
+    },
+    {
+      "h": "Tuvalet en az 1,20 m²",
+      "p": "Tuvaletin net alanı en az 1,20 m²dir. 3 veya daha az odalı konutlarda banyo ile tuvalet aynı yerde olabilir."
+    },
+    {
+      "h": "Hol ve koridor en az 1,20 metre",
+      "p": "Dairenin içindeki hol ve koridorlar 1,20 metreden dar yapılamaz; ölçüler erişilebilirlik kurallarına da uygun olmalıdır."
+    }
+  ],
+  "last": {
+    "title": "Kat planınızı imzadan önce görün.",
+    "accent": "imzadan önce",
+    "bullets": [
+      "Bu ölçüler yönetmelikteki en az değerlerdir; projeler bunun üzerinde çizilir.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Planlı Alanlar İmar Yönetmeliği md. 29"
+  }
+}

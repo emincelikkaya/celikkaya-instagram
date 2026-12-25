@@ -1,0 +1,43 @@
+{
+  "no": 49,
+  "konu": "Kat irtifakı nedir, inşaat sürerken tapunuza ne olur? (yeni konu, KONULAR #56)",
+  "yayin": "2026-12-27T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=634&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Kat irtifakı nedir, tapunuza ne olur?",
+    "subtitle": "İnşaat sürerken tapunuz 5 maddede"
+  },
+  "items": [
+    {
+      "h": "Kat irtifakı nedir?",
+      "p": "Yapılacak veya yapılmakta olan binanın daireleri için arsa üzerinde kurulan haktır; bina bitmeden dairenizi tapuda belirler."
+    },
+    {
+      "h": "Tapuya tescil ile doğar",
+      "p": "Kat irtifakı, resmî senetle ve tapu siciline tescil edilmesiyle doğar."
+    },
+    {
+      "h": "Daireniz ve arsa payınız tapuda yazar",
+      "p": "Her dairenin arsa payı ve projeye göre bağımsız bölüm numarası tapu kütüğünün beyanlar hanesine yazılır."
+    },
+    {
+      "h": "Onaylı proje esas alınır",
+      "p": "Kat karşılığı sözleşmede daireler belirlenmişse kat irtifakı, ilgili idarece onaylı mimari projeye göre kurulur."
+    },
+    {
+      "h": "İskânla kat mülkiyetine çevrilir",
+      "p": "Yapı kullanma izni alınınca kat irtifakı kendiliğinden kat mülkiyetine çevrilir; bu işlemden döner sermaye ücreti alınmaz."
+    }
+  ],
+  "last": {
+    "title": "Bina yükselirken daireniz tapuda.",
+    "accent": "tapuda",
+    "bullets": [
+      "Kat irtifakı, kat mülkiyetine geçişin ara adımıdır.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: 634 s. Kat Mülkiyeti K. md. 2, 10, 14"
+  }
+}

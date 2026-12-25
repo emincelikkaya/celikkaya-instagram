@@ -1,0 +1,43 @@
+{
+  "no": 50,
+  "konu": "Yeni binada merdiven ve giriş ne kadar geniş olur? (yeni konu, KONULAR #57)",
+  "yayin": "2026-12-28T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23722&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Yeni binada merdiven ve giriş ne kadar geniş?",
+    "subtitle": "Yönetmeliğe göre 5 kural"
+  },
+  "items": [
+    {
+      "h": "Giriş koridoru en az 1,50 metre",
+      "p": "Konut binalarında giriş koridoru, merdivene ve asansöre ulaşana kadar en az 1,50 metre genişlikte yapılır."
+    },
+    {
+      "h": "Ortak merdiven en az 1,20 metre",
+      "p": "Konutlarda ortak merdiven kolu ve sahanlıklar en az 1,20 metre genişlikte olur; yangın kaçış hesabına da uyar."
+    },
+    {
+      "h": "Ortak merdiven ahşap olamaz",
+      "p": "Çatıya ve bodruma ulaşan ortak merdivenler de aynı ölçülerle yapılır ve ahşap olamaz."
+    },
+    {
+      "h": "Girişte engelli rampası veya asansör yeri",
+      "p": "Bina girişinde engelliler için rampa ya da engelli asansörü veya kaldırma platformu yeri yapılır."
+    },
+    {
+      "h": "Döşeme kaymayan malzemeden olur",
+      "p": "Girişlerde kaymayı önleyen, tekerlekli sandalyeyi zorlamayan, standardına uygun döşeme kaplaması kullanılması zorunludur."
+    }
+  ],
+  "last": {
+    "title": "Yeni binanız herkes için güvenli.",
+    "accent": "güvenli",
+    "bullets": [
+      "Rampa eğimleri de yönetmelikte yüksekliğe göre sınırlandırılmıştır.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Planlı Alanlar İmar Yönetmeliği md. 30, 31"
+  }
+}
