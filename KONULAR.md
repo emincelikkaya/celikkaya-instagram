@@ -59,3 +59,6 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 52 | soru (Google): Riskli yapı tespitini kim ister, yıkım süresi ne kadar? | #37 · 2026-12-15 |
 | 53 | Yandaki binayla birlikte kentsel dönüşüm olur mu? (parsel birleştirme) | #42 · 2026-12-20 |
 | 54 | Kentsel dönüşüm toplantısı nasıl yapılır, kim çağırır? | #43 · 2026-12-21 |
+| 55 | Yeni dairede odalar en az kaç m² olur? | #48 · 2026-12-26 (video hazır; Metricool limiti nedeniyle zamanlanmadı) |
+| 56 | Kat irtifakı nedir, inşaat sürerken tapunuza ne olur? | #49 · 2026-12-27 (video hazır; Metricool limiti nedeniyle zamanlanmadı) |
+| 57 | Yeni binada merdiven ve giriş ne kadar geniş olur? | #50 · 2026-12-28 (video hazır; Metricool limiti nedeniyle zamanlanmadı) |
