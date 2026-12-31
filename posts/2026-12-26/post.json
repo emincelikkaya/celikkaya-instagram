@@ -1,7 +1,7 @@
 {
   "no": 48,
   "konu": "Yeni dairede odalar en az kaç m² olur? (yeni konu, KONULAR #55)",
-  "yayin": "2026-12-26T12:30:00+03:00",
+  "yayin": "2027-01-01T12:30:00+03:00",
   "kaynaklar": [
     "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23722&MevzuatTur=7&MevzuatTertip=5"
   ],
@@ -39,5 +39,6 @@
       "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
     ],
     "note": "Bilgilendirme amaçlıdır. Kaynak: Planlı Alanlar İmar Yönetmeliği md. 29"
-  }
+  },
+  "metricool_reel_id": 495632285
 }
