@@ -62,3 +62,4 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 55 | Yeni dairede odalar en az kaç m² olur? | #48 · 2027-01-01 (26 Aralık'ta limit nedeniyle zamanlanamamıştı) |
 | 56 | Kat irtifakı nedir, inşaat sürerken tapunuza ne olur? | #49 · 2026-12-27 (video hazır; Metricool limiti nedeniyle zamanlanmadı) |
 | 57 | Yeni binada merdiven ve giriş ne kadar geniş olur? | #50 · 2026-12-28 (video hazır; Metricool limiti nedeniyle zamanlanmadı) |
+| 58 | Yeni binada tavan yüksekliği ne kadar olur? | #51 · 2027-01-04 |

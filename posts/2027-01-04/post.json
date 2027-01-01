@@ -1,0 +1,43 @@
+{
+  "no": 51,
+  "konu": "Yeni binada tavan yüksekliği ne kadar olur? (yeni konu, KONULAR #58)",
+  "yayin": "2027-01-04T12:30:00+03:00",
+  "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23722&MevzuatTur=7&MevzuatTertip=5"
+  ],
+  "cover": {
+    "title": "Yeni dairede tavan yüksekliği ne kadar olur?",
+    "subtitle": "Yönetmeliğe göre 5 ölçü"
+  },
+  "items": [
+    {
+      "h": "Yaşanan odalarda en az 2,60 metre",
+      "p": "Kural olarak oturulan katların iç yüksekliği, asma katlar hariç 2,60 metreden az olamaz."
+    },
+    {
+      "h": "Banyo ve koridorda 2,20 metre",
+      "p": "Banyo, tuvalet, kiler, merdiven altı ve geçitlerde iç yükseklik 2,20 metreye kadar düşürülebilir."
+    },
+    {
+      "h": "Konut katı en fazla 3,60 metre",
+      "p": "Plan aksini belirlemediyse konut bölgelerinde döşemeden döşemeye kat yüksekliği en fazla 3,60 metre kabul edilir."
+    },
+    {
+      "h": "Zemin katta dükkân varsa 4,50 metre",
+      "p": "Zemin katında ticaret yapılabilen konut bölgelerinde zemin kat yüksekliği en fazla 4,50 metre olabilir."
+    },
+    {
+      "h": "Otopark en az 2,20 metre",
+      "p": "Bodrumdaki otopark, garaj ve kazan dairesinin yüksekliği, hizmete göre belirlenir ama 2,20 metrenin altında olamaz."
+    }
+  ],
+  "last": {
+    "title": "Ferah daireler, yönetmelik güvencesinde.",
+    "accent": "Ferah",
+    "bullets": [
+      "Kesit ve kat planlarını imzadan önce birlikte inceliyoruz.",
+      "Riskli yapı tespiti için uğraşmayın; ücretsiz biz yaptıralım."
+    ],
+    "note": "Bilgilendirme amaçlıdır. Kaynak: Planlı Alanlar İmar Yönetmeliği md. 28"
+  }
+}
