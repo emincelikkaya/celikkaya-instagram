@@ -60,6 +60,6 @@ Durum sütunu boş olan ilk konu sıradaki gönderidir. Ajan kullandığı konuy
 | 53 | Yandaki binayla birlikte kentsel dönüşüm olur mu? (parsel birleştirme) | #42 · 2026-12-20 |
 | 54 | Kentsel dönüşüm toplantısı nasıl yapılır, kim çağırır? | #43 · 2026-12-21 |
 | 55 | Yeni dairede odalar en az kaç m² olur? | #48 · 2027-01-01 (26 Aralık'ta limit nedeniyle zamanlanamamıştı) |
-| 56 | Kat irtifakı nedir, inşaat sürerken tapunuza ne olur? | #49 · 2026-12-27 (video hazır; Metricool limiti nedeniyle zamanlanmadı) |
-| 57 | Yeni binada merdiven ve giriş ne kadar geniş olur? | #50 · 2026-12-28 (video hazır; Metricool limiti nedeniyle zamanlanmadı) |
+| 56 | Kat irtifakı nedir, inşaat sürerken tapunuza ne olur? | #49 · 2027-01-02 (27 Aralık'ta limit nedeniyle zamanlanamamıştı) |
+| 57 | Yeni binada merdiven ve giriş ne kadar geniş olur? | #50 · 2027-01-03 (28 Aralık'ta limit nedeniyle zamanlanamamıştı) |
 | 58 | Yeni binada tavan yüksekliği ne kadar olur? | #51 · 2027-01-04 |
